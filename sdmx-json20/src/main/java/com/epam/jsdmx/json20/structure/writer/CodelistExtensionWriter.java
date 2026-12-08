@@ -28,16 +28,16 @@ public class CodelistExtensionWriter {
     }
 
     public void writeCodeListExtentions(JsonGenerator jsonGenerator, List<? extends CodelistExtension> extensions) throws IOException {
-        jsonGenerator.writeFieldName(StructureUtils.CODE_LIST_EXTENSIONS);
-        jsonGenerator.writeStartArray();
         if (CollectionUtils.isNotEmpty(extensions)) {
+            jsonGenerator.writeFieldName(StructureUtils.CODE_LIST_EXTENSIONS);
+            jsonGenerator.writeStartArray();
             for (CodelistExtension codelistExtension : extensions) {
                 if (codelistExtension != null) {
                     write(jsonGenerator, codelistExtension);
                 }
             }
+            jsonGenerator.writeEndArray();
         }
-        jsonGenerator.writeEndArray();
     }
 
     public void write(JsonGenerator jsonGenerator, CodelistExtension codelistExtension) throws IOException {

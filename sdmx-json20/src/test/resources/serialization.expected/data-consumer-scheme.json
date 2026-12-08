@@ -26,7 +26,6 @@
   "isPartial": false,
   "dataConsumers": [
     {
-      "annotations": [],
       "id": "DC",
       "name": "Data Consumer",
       "names": {

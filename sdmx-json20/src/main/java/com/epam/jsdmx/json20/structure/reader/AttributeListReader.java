@@ -186,6 +186,7 @@ public class AttributeListReader {
                     GroupRelationshipImpl groupRelationship = new GroupRelationshipImpl();
                     groupRelationship.setGroupKey(getStringJsonField(parser));
                     return groupRelationship;
+                case StructureUtils.DATAFLOW:
                 case StructureUtils.NONE:
                     parser.nextToken();
                     parser.nextToken();

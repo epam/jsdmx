@@ -1,0 +1,75 @@
+{
+  "data": {
+    "codelists": [
+      {
+        "annotations": [
+          {
+            "id": "1",
+            "type": "type1",
+            "text": "text",
+            "texts": {
+              "en": "text"
+            }
+          },
+          {
+            "id": "WITHOUT_TEXT",
+            "text": "",
+            "texts": {}
+          }
+        ],
+        "id": "ARTEFACT",
+        "name": "Maintanable artefact",
+        "names": {
+          "en": "Maintanable artefact",
+          "fr-CA": "artefact"
+        },
+        "description": "Some artefact",
+        "descriptions": {
+          "en": "Some artefact"
+        },
+        "version": "1.2",
+        "validTo": "2022-07-17T10:11:16Z",
+        "validFrom": "2022-07-17T10:11:16Z",
+        "agencyID": "IMF",
+        "isPartial": true,
+        "codes": [
+          {
+            "id": "CODE1",
+            "name": "code 1",
+            "names": {
+              "en": "code 1"
+            },
+            "description": "code 1 desc",
+            "descriptions": {
+              "en": "code 1 desc"
+            },
+            "parent": "CODE2"
+          },
+          {
+            "id": "CODE2",
+            "name": "code 2",
+            "names": {
+              "en": "code 2"
+            },
+            "description": "code 2 desc",
+            "descriptions": {
+              "en": "code 2 desc"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "schema": "https://json.sdmx.org/2.0.0/sdmx-json-structure-schema.json",
+    "id": "IDREF7553",
+    "test": false,
+    "prepared": "2022-04-03T15:35:01Z",
+    "contentLanguages": [
+      "en"
+    ],
+    "sender": {
+      "id": "unknown"
+    }
+  }
+}
