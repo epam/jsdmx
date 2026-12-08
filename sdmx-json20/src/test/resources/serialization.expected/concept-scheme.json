@@ -25,7 +25,6 @@
   "agencyID": "IMF",
   "concepts": [
     {
-      "annotations": [],
       "id": "COUNTRY",
       "name": "Country",
       "names": {

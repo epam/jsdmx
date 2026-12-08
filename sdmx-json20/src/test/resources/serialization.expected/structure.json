@@ -2,7 +2,6 @@
   "data": {
     "categorisations": [
       {
-        "annotations": [],
         "description": "categ",
         "agencyID": "EPM",
         "id": "catid",
@@ -16,14 +15,12 @@
     ],
     "dataStructures": [
       {
-        "annotations": [],
         "id": "DSD1",
         "version": "1.0"
       }
     ],
     "hierarchies": [
       {
-        "annotations": [],
         "hierarchicalCodes": [],
         "id": "Hi1",
         "version": "1.0",
@@ -33,7 +30,6 @@
     "representationMaps": [
       {
         "representationMappings": [],
-        "annotations": [],
         "id": "RM1",
         "version": "1.0"
       }
@@ -41,14 +37,12 @@
     "metadataStructures": [
       {
         "metadataStructureComponents": {},
-        "annotations": [],
         "id": "MDSD1",
         "version": "1.0"
       }
     ],
     "categorySchemes": [
       {
-        "annotations": [],
         "isPartial": false,
         "id": "CS1",
         "categories": [],
@@ -57,39 +51,33 @@
     ],
     "codelists": [
       {
-        "annotations": [],
         "isPartial": false,
         "id": "CL1",
-        "version": "1.0",
-        "codelistExtensions": []
+        "version": "1.0"
       }
     ],
     "conceptSchemes": [
       {
         "concepts": [],
         "isPartial": false,
-        "annotations": [],
         "id": "CS1",
         "version": "1.0"
       },
       {
         "concepts": [],
         "isPartial": false,
-        "annotations": [],
         "id": "CS2",
         "version": "1.0"
       }
     ],
     "dataflows": [
       {
-        "annotations": [],
         "id": "DF1",
         "version": "1.0"
       }
     ],
     "metadataflows": [
       {
-        "annotations": [],
         "id": "MF1",
         "version": "1.0"
       }

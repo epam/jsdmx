@@ -26,10 +26,25 @@ public class DefaultHeaderProvider {
     public static final String SCHEMA
         = "https://raw.githubusercontent.com/sdmx-twg/sdmx-json/master/metadata-message/tools/schemas/2.0.0/sdmx-json-metadata-schema.json";
 
+    /**
+     * Address of the official SDMX-JSON 2.0.0 schema for structure messages.
+     */
+    public static final String STRUCTURE_SCHEMA = "https://json.sdmx.org/2.0.0/sdmx-json-structure-schema.json";
+
+    private final String schema;
+
+    public DefaultHeaderProvider() {
+        this(SCHEMA);
+    }
+
+    public DefaultHeaderProvider(String schema) {
+        this.schema = schema;
+    }
+
     @SneakyThrows
     public Header provide() {
         Header header = new Header();
-        header.setSchema(new URI(SCHEMA));
+        header.setSchema(new URI(schema));
         header.setId(generateId());
         header.setContentLanguages(getDefaultLocales());
         header.setTest(false);

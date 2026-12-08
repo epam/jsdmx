@@ -1,0 +1,100 @@
+{
+  "data": {
+    "dataStructures": [
+      {
+        "annotations": [
+          {
+            "id": "1",
+            "type": "type1",
+            "text": "text",
+            "texts": {
+              "en": "text"
+            }
+          }
+        ],
+        "id": "ARTEFACT",
+        "name": "Maintanable artefact",
+        "names": {
+          "en": "Maintanable artefact",
+          "fr-CA": "artefact"
+        },
+        "description": "Some artefact",
+        "descriptions": {
+          "en": "Some artefact"
+        },
+        "version": "1.2",
+        "validTo": "2022-07-17T10:11:16Z",
+        "validFrom": "2022-07-17T10:11:16Z",
+        "agencyID": "IMF",
+        "dataStructureComponents": {
+          "attributeList": {
+            "id": "AttributeDescriptor"
+          },
+          "dimensionList": {
+            "id": "DimensionDescriptor",
+            "dimensions": [
+              {
+                "id": "DIM1",
+                "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:DIMENSION(1.6.1).DATE_VALUE",
+                "localRepresentation": {
+                  "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=IMF:CODELIST(1.0)"
+                },
+                "position": 1,
+                "type": "Dimension",
+                "conceptRoles": [
+                  "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ADVANCED_RELEASE_CALANDER(1.5.1).DATE_VALUE"
+                ]
+              }
+            ],
+            "timeDimensions": [
+              {
+                "id": "TIME_PERIOD",
+                "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:TIME_DIMENSION(1.6.1).DATE_VALUE",
+                "localRepresentation": {
+                  "format": {
+                    "dataType": "BasicTimePeriod"
+                  }
+                },
+                "position": 2,
+                "type": "TimeDimension"
+              }
+            ]
+          },
+          "measureList": {
+            "id": "MeasureDescriptor",
+            "measures": [
+              {
+                "id": "MES1",
+                "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:MEASURE(1.5.2).DATE_VALUE",
+                "localRepresentation": {
+                  "format": {
+                    "dataType": "BasicTimePeriod",
+                    "isMultiLingual": false
+                  }
+                },
+                "isMandatory": false,
+                "conceptRoles": [
+                  "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ADVANCED_RELEASE_CALANDER(1.5.1).DATE_VALUE",
+                  "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:ADVANCED_RELEASE_CALANDER_DIAGNOSTICS(1.5.2).DATE_VALUE"
+                ]
+              }
+            ]
+          }
+        },
+        "metadata": "urn:sdmx:org.sdmx.infomodel.metadatastructure.MetadataStructure=QUANTHUB:ECOFIN_DSD(1.2)"
+      }
+    ]
+  },
+  "meta": {
+    "schema": "https://json.sdmx.org/2.0.0/sdmx-json-structure-schema.json",
+    "id": "IDREF7553",
+    "test": false,
+    "prepared": "2022-04-03T15:35:01Z",
+    "contentLanguages": [
+      "en"
+    ],
+    "sender": {
+      "id": "unknown"
+    }
+  }
+}

@@ -45,7 +45,7 @@ public final class JsonWriterFactory {
     }
 
     public JsonStructureWriter newInstance(OutputStream outputStream) {
-        final var metaWriter = new MetaWriter(languagePriorities, new DefaultHeaderProvider());
+        final var metaWriter = new MetaWriter(languagePriorities, new DefaultHeaderProvider(DefaultHeaderProvider.STRUCTURE_SCHEMA));
         final var structureWriters = writers();
 
         return new JsonStructureWriter(
@@ -58,7 +58,7 @@ public final class JsonWriterFactory {
 
     public JsonStructureWriter newInstance(OutputStream outputStream,
                                            Map<StructureClass, ? extends MaintainableWriter<? extends MaintainableArtefact>> customStructureWriters) {
-        final var metaWriter = new MetaWriter(languagePriorities, new DefaultHeaderProvider());
+        final var metaWriter = new MetaWriter(languagePriorities, new DefaultHeaderProvider(DefaultHeaderProvider.STRUCTURE_SCHEMA));
         final var defaultStructureWriters = writers();
         final List<MaintainableWriter<? extends MaintainableArtefact>> structureWriters = new ArrayList<>();
 

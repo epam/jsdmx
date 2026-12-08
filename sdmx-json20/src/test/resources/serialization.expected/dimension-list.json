@@ -1,12 +1,10 @@
 {
   "dimensionList": {
-    "annotations": [],
     "id": "DimensionDescriptor",
     "dimensions": [
       {
         "position": 1,
         "id": "DIM1",
-        "annotations": [],
         "type": "Dimension",
         "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:DIMENSION(1.6.1).DATE_VALUE",
         "conceptRoles": [
@@ -21,7 +19,6 @@
       {
         "position": 2,
         "id": "TIME_PERIOD",
-        "annotations": [],
         "type": "TimeDimension",
         "conceptIdentity": "urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=IMF:TIME_DIMENSION(1.6.1).DATE_VALUE"
       }

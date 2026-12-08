@@ -38,7 +38,6 @@
       "level": "Lev1",
       "hierarchicalCodes": [
         {
-          "annotations": [],
           "id": "1",
           "validFrom": "2022-07-17T10:11:16.345Z",
           "validTo": "2022-07-17T10:11:16.345Z",
@@ -48,7 +47,6 @@
     }
   ],
   "level": {
-    "annotations": [],
     "id": "levId",
     "name": "hierarchy name",
     "names": {
@@ -62,7 +60,6 @@
       "interval": 1
     },
     "level": {
-      "annotations": [],
       "id": "levUn",
       "name": "underLevel",
       "names": {

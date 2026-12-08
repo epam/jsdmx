@@ -56,7 +56,6 @@
       },
       "transitions": [
         {
-          "annotations": [],
           "id": "Trans",
           "localID": "Loc",
           "condition": "Doo",
