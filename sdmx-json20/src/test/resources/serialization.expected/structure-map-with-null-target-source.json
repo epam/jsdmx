@@ -27,7 +27,6 @@
   "target": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EPM:DataFTarget(3.0)",
   "epochMaps": [
     {
-      "annotations": [],
       "id": "EPOCH1",
       "mappedComponents": [
         {
@@ -47,7 +46,6 @@
   ],
   "datePatternMaps": [
     {
-      "annotations": [],
       "id": "DP1",
       "mappedComponents": [
         {
@@ -70,25 +68,21 @@
     {
       "frequencyId": "CODE_3",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR3"
     },
     {
       "frequencyId": "CODE_1",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR1"
     },
     {
       "frequencyId": "CODE_2",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR2"
     }
   ],
   "componentMaps": [
     {
-      "annotations": [],
       "source": [
         "CompMapRepS"
       ],
@@ -98,13 +92,11 @@
       "representationMap": "urn:sdmx:org.sdmx.infomodel.structuremapping.RepresentationMap=IMF:ARTEFACT(1.2)"
     },
     {
-      "annotations": [],
       "representationMap": "urn:sdmx:org.sdmx.infomodel.structuremapping.RepresentationMap=IMF:ARTEFACT(1.2)"
     }
   ],
   "fixedValueMaps": [
     {
-      "annotations": [],
       "value": "value"
     }
   ]

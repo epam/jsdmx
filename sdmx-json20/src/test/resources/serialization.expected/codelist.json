@@ -26,7 +26,6 @@
   "isPartial": true,
   "codes": [
     {
-      "annotations": [],
       "id": "CODE1",
       "name": "code 1",
       "names": {
@@ -39,7 +38,6 @@
       "parent": "CODE2"
     },
     {
-      "annotations": [],
       "id": "CODE2",
       "name": "code 2",
       "names": {

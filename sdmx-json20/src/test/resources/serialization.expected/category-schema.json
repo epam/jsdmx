@@ -61,7 +61,6 @@
             "en": "Category3"
           },
           "name": "Category3",
-          "annotations": [],
           "description": "description category3",
           "id": "Category-3",
           "descriptions": {
@@ -78,7 +77,6 @@
         "en": "Category4"
       },
       "name": "Category4",
-      "annotations": [],
       "id": "Category-4"
     }
   ],

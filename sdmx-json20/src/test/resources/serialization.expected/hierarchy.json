@@ -4,7 +4,6 @@
       "en": "hierarchy name"
     },
     "name": "hierarchy name",
-    "annotations": [],
     "description": "hierarchy desc",
     "id": "levId",
     "descriptions": {
@@ -52,7 +51,6 @@
     {
       "code": "urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(2.1.1).CL2",
       "level": "Lev2",
-      "annotations": [],
       "id": "hi-2",
       "validFrom": "2022-07-17T10:11:16.345Z",
       "validTo": "2022-07-17T10:11:16.345Z"

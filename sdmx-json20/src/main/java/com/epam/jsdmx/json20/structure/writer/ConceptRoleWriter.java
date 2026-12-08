@@ -17,13 +17,13 @@ public class ConceptRoleWriter {
     }
 
     public void write(JsonGenerator jsonGenerator, List<ArtefactReference> conceptRoles) throws IOException {
-        jsonGenerator.writeFieldName(StructureUtils.CONCEPT_ROLES);
-        jsonGenerator.writeStartArray();
         if (conceptRoles != null && !conceptRoles.isEmpty()) {
+            jsonGenerator.writeFieldName(StructureUtils.CONCEPT_ROLES);
+            jsonGenerator.writeStartArray();
             for (ArtefactReference structureItemReference : conceptRoles) {
                 jsonGenerator.writeString(referenceAdapter.toAdaptedUrn(structureItemReference));
             }
+            jsonGenerator.writeEndArray();
         }
-        jsonGenerator.writeEndArray();
     }
 }

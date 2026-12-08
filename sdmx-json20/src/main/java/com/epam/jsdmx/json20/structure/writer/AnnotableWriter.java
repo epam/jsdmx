@@ -8,6 +8,7 @@ import com.epam.jsdmx.infomodel.sdmx30.AnnotableArtefact;
 import com.epam.jsdmx.infomodel.sdmx30.Annotation;
 
 import com.fasterxml.jackson.core.JsonGenerator;
+import org.apache.commons.lang3.StringUtils;
 
 public class AnnotableWriter {
 
@@ -32,10 +33,6 @@ public class AnnotableWriter {
         if (!annotations.isEmpty()) {
             jsonGenerator.writeFieldName(StructureUtils.ANNOTATIONS);
             writeArray(jsonGenerator, annotations);
-        } else {
-            jsonGenerator.writeFieldName(StructureUtils.ANNOTATIONS);
-            jsonGenerator.writeStartArray();
-            jsonGenerator.writeEndArray();
         }
     }
 
@@ -63,7 +60,8 @@ public class AnnotableWriter {
         }
         final var i18nText = annotation.getText();
         if (i18nText != null) {
-            jsonGenerator.writeStringField(StructureUtils.TEXT, StructureUtils.getLocalisedValue(i18nText, languagePriorities));
+            final String text = StructureUtils.getLocalisedValue(i18nText, languagePriorities);
+            jsonGenerator.writeStringField(StructureUtils.TEXT, StringUtils.defaultString(text));
             StructureUtils.writeInternationalString(jsonGenerator, i18nText, StructureUtils.TEXTS);
         }
         linksWriter.writeLinks(jsonGenerator, annotation.getUrl());

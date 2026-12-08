@@ -31,25 +31,21 @@
     {
       "frequencyId": "CODE_3",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR3"
     },
     {
       "frequencyId": "CODE_1",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR1"
     },
     {
       "frequencyId": "CODE_2",
       "datePattern": "2022-11",
-      "annotations": [],
       "id": "FR2"
     }
   ],
   "fixedValueMaps": [
     {
-      "annotations": [],
       "value": "value"
     }
   ]

@@ -13,7 +13,6 @@
           "localRepresentation": {
             "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=IMF:CODELIST(1.0)"
           },
-          "annotations": [],
           "maxOccurs": 20,
           "metadataAttributes": [
             {
@@ -22,7 +21,6 @@
               "localRepresentation": {
                 "enumeration": "urn:sdmx:org.sdmx.infomodel.codelist.Codelist=IMF:CODELIST(1.0)"
               },
-              "annotations": [],
               "maxOccurs": 20,
               "id": "meta-2",
               "isPresentational": true

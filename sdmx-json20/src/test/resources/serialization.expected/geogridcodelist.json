@@ -20,7 +20,6 @@
       },
       "geoCell": "Value1",
       "name": "code 1",
-      "annotations": [],
       "description": "code 1 desc",
       "id": "CODE1",
       "descriptions": {
@@ -33,7 +32,6 @@
       },
       "geoCell": "Value2",
       "name": "code 2",
-      "annotations": [],
       "description": "code 2 desc",
       "id": "CODE2",
       "descriptions": {
